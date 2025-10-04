@@ -76,6 +76,19 @@ Just API's from some language model sites.
 </table>
 
 
+## 📚 Documentation
+
+**Comprehensive documentation is now available!** For detailed information about the API, providers, installation, and usage patterns, visit the documentation:
+
+| Document | Description | Link |
+| -------- | ----------- | ---- |
+| **📖 Documentation Home** | Complete documentation index | [![Link to Docs](https://img.shields.io/badge/Link-Documentation-blue)](docs/README.md) |
+| **🚀 Installation Guide** | Detailed installation instructions for all platforms | [![Link to Guide](https://img.shields.io/badge/Link-Installation-blue)](docs/INSTALLATION.md) |
+| **📘 API Documentation** | Complete API reference and usage guide | [![Link to API](https://img.shields.io/badge/Link-API%20Docs-blue)](docs/API.md) |
+| **🔌 Provider Documentation** | Detailed guides for each provider | [![Link to Providers](https://img.shields.io/badge/Link-Providers-blue)](docs/PROVIDERS.md) |
+| **💡 Examples & Patterns** | Practical examples and best practices | [![Link to Examples](https://img.shields.io/badge/Link-Examples-blue)](docs/EXAMPLES.md) |
+| **🖥️ GUI Documentation** | User interface guides and customization | [![Link to GUI](https://img.shields.io/badge/Link-GUI%20Docs-blue)](docs/GUI.md) |
+
 ## Table of Contents
 | Section | Description | Link | Status |
 | ------- | ----------- | ---- | ------ |
